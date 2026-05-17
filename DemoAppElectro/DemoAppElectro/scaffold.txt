@@ -1,0 +1,7 @@
+﻿dotnet tool install --global dotnet-ef
+
+dotnet add package Microsoft.EntityFrameworkCore --version 8.0.11
+dotnet add package Microsoft.EntityFrameworkCore.Tools --version 8.0.11
+dotnet add package Pomelo.EntityFrameworkCore.MySql --version 8.0.2
+
+dotnet ef dbcontext scaffold "server=localhost;user=root;database=electronics;password=123456789" Pomelo.EntityFrameworkCore.Mysql --context-dir "DbContexts" --output-dir "Entities"

@@ -1,0 +1,11 @@
+idProducts;ProductsArticle;ProductsName;ProductsPrice;ProductsSale;ProductsCount;ProductsDescription;ProductsImage;ProductsManufId;ProductsCatId;ProductsSuppId
+1;А112Т4;1;17000.00;10;6;Парфюмерная вода Chanel Chance 50 мл;1.jpg;1;1;1
+2;F635R4;2;16500.00;10;13;Туалетная вода Dior Sauvage 60 мл;2.jpg;2;1;1
+3;H782T5;3;3999.00;15;5;Увлажняющий крем L’Or?al Revitalift;3.jpg;3;2;1
+4;G783F5;4;1049.00;10;8;Тональный крем Maybelline Fit Me;4.jpg;4;3;1
+5;J384T6;5;1699.00;15;16;Тушь Max Factor False Lash Effect;5.jpg;5;3;1
+6;D572U8;6;5799.00;20;6;Шампунь против перхоти Head & Shoulders 400 мл;6.jpg;6;4;2
+7;D268G5;7;49999.00;10;12;Гель для душа Nivea Fresh 250 мл;7.jpg;7;5;3
+8;T324F5;8;12680.00;5;5;Пудра NYX Professional Makeup;8.jpg;8;3;3
+9;K358H6;9;136499.00;20;2;Тканевая маска Garnier увлажняющая;9.jpg;9;2;3
+10;H535R5;10;79499.00;40;7;Бальзам для губ EOS Strawberry;10.jpg;10;6;3

@@ -1,0 +1,245 @@
+D:\Documents\Kolleg\4\8 сем\DEMON\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\DemoAppElectro.exe
+D:\Documents\Kolleg\4\8 сем\DEMON\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\DemoAppElectro.deps.json
+D:\Documents\Kolleg\4\8 сем\DEMON\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\DemoAppElectro.runtimeconfig.json
+D:\Documents\Kolleg\4\8 сем\DEMON\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\DemoAppElectro.dll
+D:\Documents\Kolleg\4\8 сем\DEMON\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\DemoAppElectro.pdb
+D:\Documents\Kolleg\4\8 сем\DEMON\DemoAppElectro\DemoAppElectro\obj\Debug\net8.0-windows\Styles.baml
+D:\Documents\Kolleg\4\8 сем\DEMON\DemoAppElectro\DemoAppElectro\obj\Debug\net8.0-windows\Windows\AuthWindow.g.cs
+D:\Documents\Kolleg\4\8 сем\DEMON\DemoAppElectro\DemoAppElectro\obj\Debug\net8.0-windows\App.g.cs
+D:\Documents\Kolleg\4\8 сем\DEMON\DemoAppElectro\DemoAppElectro\obj\Debug\net8.0-windows\DemoAppElectro_Content.g.cs
+D:\Documents\Kolleg\4\8 сем\DEMON\DemoAppElectro\DemoAppElectro\obj\Debug\net8.0-windows\DemoAppElectro_MarkupCompile.cache
+D:\Documents\Kolleg\4\8 сем\DEMON\DemoAppElectro\DemoAppElectro\obj\Debug\net8.0-windows\DemoAppElectro_MarkupCompile.lref
+D:\Documents\Kolleg\4\8 сем\DEMON\DemoAppElectro\DemoAppElectro\obj\Debug\net8.0-windows\App.baml
+D:\Documents\Kolleg\4\8 сем\DEMON\DemoAppElectro\DemoAppElectro\obj\Debug\net8.0-windows\Windows\AuthWindow.baml
+D:\Documents\Kolleg\4\8 сем\DEMON\DemoAppElectro\DemoAppElectro\obj\Debug\net8.0-windows\DemoAppElectro.g.resources
+D:\Documents\Kolleg\4\8 сем\DEMON\DemoAppElectro\DemoAppElectro\obj\Debug\net8.0-windows\DemoAppElectro.GeneratedMSBuildEditorConfig.editorconfig
+D:\Documents\Kolleg\4\8 сем\DEMON\DemoAppElectro\DemoAppElectro\obj\Debug\net8.0-windows\DemoAppElectro.AssemblyInfoInputs.cache
+D:\Documents\Kolleg\4\8 сем\DEMON\DemoAppElectro\DemoAppElectro\obj\Debug\net8.0-windows\DemoAppElectro.AssemblyInfo.cs
+D:\Documents\Kolleg\4\8 сем\DEMON\DemoAppElectro\DemoAppElectro\obj\Debug\net8.0-windows\DemoAppElectro.csproj.CoreCompileInputs.cache
+D:\Documents\Kolleg\4\8 сем\DEMON\DemoAppElectro\DemoAppElectro\obj\Debug\net8.0-windows\DemoAppElectro.sourcelink.json
+D:\Documents\Kolleg\4\8 сем\DEMON\DemoAppElectro\DemoAppElectro\obj\Debug\net8.0-windows\DemoAppElectro.dll
+D:\Documents\Kolleg\4\8 сем\DEMON\DemoAppElectro\DemoAppElectro\obj\Debug\net8.0-windows\refint\DemoAppElectro.dll
+D:\Documents\Kolleg\4\8 сем\DEMON\DemoAppElectro\DemoAppElectro\obj\Debug\net8.0-windows\DemoAppElectro.pdb
+D:\Documents\Kolleg\4\8 сем\DEMON\DemoAppElectro\DemoAppElectro\obj\Debug\net8.0-windows\DemoAppElectro.genruntimeconfig.cache
+D:\Documents\Kolleg\4\8 сем\DEMON\DemoAppElectro\DemoAppElectro\obj\Debug\net8.0-windows\ref\DemoAppElectro.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\DemoAppElectro.exe
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\DemoAppElectro.deps.json
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\DemoAppElectro.runtimeconfig.json
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\DemoAppElectro.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\DemoAppElectro.pdb
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\Humanizer.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyModel.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\Mono.TextTemplating.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\MySqlConnector.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\Pomelo.EntityFrameworkCore.MySql.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\System.Composition.AttributedModel.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\System.Composition.Convention.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\System.Composition.Hosting.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\System.Composition.Runtime.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\System.Composition.TypedParts.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\obj\Debug\net8.0-windows\DemoAppElectro.csproj.AssemblyReference.cache
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\obj\Debug\net8.0-windows\Styles.baml
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\obj\Debug\net8.0-windows\Windows\AuthWindow.g.cs
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\obj\Debug\net8.0-windows\Windows\CatalogWindow.g.cs
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\obj\Debug\net8.0-windows\DemoAppElectro_Content.g.cs
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\obj\Debug\net8.0-windows\DemoAppElectro_MarkupCompile.cache
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\obj\Debug\net8.0-windows\DemoAppElectro_MarkupCompile.lref
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\obj\Debug\net8.0-windows\App.baml
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\obj\Debug\net8.0-windows\Windows\AuthWindow.baml
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\obj\Debug\net8.0-windows\Windows\CatalogWindow.baml
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\obj\Debug\net8.0-windows\DemoAppElectro.g.resources
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\obj\Debug\net8.0-windows\DemoAppElectro.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\obj\Debug\net8.0-windows\DemoAppElectro.AssemblyInfoInputs.cache
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\obj\Debug\net8.0-windows\DemoAppElectro.AssemblyInfo.cs
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\obj\Debug\net8.0-windows\DemoAppElectro.csproj.CoreCompileInputs.cache
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\obj\Debug\net8.0-windows\DemoAppE.D2FD92F7.Up2Date
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\obj\Debug\net8.0-windows\DemoAppElectro.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\obj\Debug\net8.0-windows\refint\DemoAppElectro.dll
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\obj\Debug\net8.0-windows\DemoAppElectro.pdb
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\obj\Debug\net8.0-windows\DemoAppElectro.genruntimeconfig.cache
+C:\Users\root\Desktop\Work_here\DemoAppElectro\DemoAppElectro\obj\Debug\net8.0-windows\ref\DemoAppElectro.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\obj\Debug\net8.0-windows\DemoAppElectro.csproj.AssemblyReference.cache
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\obj\Debug\net8.0-windows\Styles.baml
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\obj\Debug\net8.0-windows\Windows\AddProductWindow.g.cs
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\obj\Debug\net8.0-windows\Windows\AuthWindow.g.cs
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\obj\Debug\net8.0-windows\Windows\EditProductWindow.g.cs
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\obj\Debug\net8.0-windows\DemoAppElectro_Content.g.cs
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\obj\Debug\net8.0-windows\DemoAppElectro_MarkupCompile.cache
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\obj\Debug\net8.0-windows\DemoAppElectro_MarkupCompile.lref
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\obj\Debug\net8.0-windows\Windows\CatalogWindow.g.cs
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\DemoAppElectro.exe
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\DemoAppElectro.deps.json
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\DemoAppElectro.runtimeconfig.json
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\DemoAppElectro.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\DemoAppElectro.pdb
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\Humanizer.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyModel.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\Mono.TextTemplating.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\MySqlConnector.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\Pomelo.EntityFrameworkCore.MySql.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\System.Composition.AttributedModel.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\System.Composition.Convention.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\System.Composition.Hosting.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\System.Composition.Runtime.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\System.Composition.TypedParts.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\obj\Debug\net8.0-windows\App.baml
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\obj\Debug\net8.0-windows\Windows\AddProductWindow.baml
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\obj\Debug\net8.0-windows\Windows\AuthWindow.baml
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\obj\Debug\net8.0-windows\Windows\CatalogWindow.baml
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\obj\Debug\net8.0-windows\Windows\EditProductWindow.baml
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\obj\Debug\net8.0-windows\DemoAppElectro.g.resources
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\obj\Debug\net8.0-windows\DemoAppElectro.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\obj\Debug\net8.0-windows\DemoAppElectro.AssemblyInfoInputs.cache
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\obj\Debug\net8.0-windows\DemoAppElectro.AssemblyInfo.cs
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\obj\Debug\net8.0-windows\DemoAppElectro.csproj.CoreCompileInputs.cache
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\obj\Debug\net8.0-windows\DemoAppE.D2FD92F7.Up2Date
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\obj\Debug\net8.0-windows\DemoAppElectro.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\obj\Debug\net8.0-windows\refint\DemoAppElectro.dll
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\obj\Debug\net8.0-windows\DemoAppElectro.pdb
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\obj\Debug\net8.0-windows\DemoAppElectro.genruntimeconfig.cache
+C:\Users\root\Desktop\DemoAppElectro\DemoAppElectro\obj\Debug\net8.0-windows\ref\DemoAppElectro.dll

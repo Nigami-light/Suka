@@ -1,0 +1,103 @@
+<mxfile host="Electron">
+  <diagram name="Страница-1" id="cQSzncchawL_l89e5Fx0">
+    <mxGraphModel dx="590" dy="516" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="vnZ6OE1XLkMS-5y1dNcl-10" edge="1" parent="1" source="vnZ6OE1XLkMS-5y1dNcl-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=14;fontFamily=Times New Roman;" target="vnZ6OE1XLkMS-5y1dNcl-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vnZ6OE1XLkMS-5y1dNcl-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=34;fontSize=14;fontFamily=Times New Roman;" value="Начало" vertex="1">
+          <mxGeometry height="50" width="205" x="257.5" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="vnZ6OE1XLkMS-5y1dNcl-11" edge="1" parent="1" source="vnZ6OE1XLkMS-5y1dNcl-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=14;fontFamily=Times New Roman;" target="vnZ6OE1XLkMS-5y1dNcl-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vnZ6OE1XLkMS-5y1dNcl-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;fontFamily=Times New Roman;" value="Анализ задания и требоований" vertex="1">
+          <mxGeometry height="60" width="200" x="260" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="vnZ6OE1XLkMS-5y1dNcl-19" edge="1" parent="1" source="vnZ6OE1XLkMS-5y1dNcl-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=14;fontFamily=Times New Roman;" target="vnZ6OE1XLkMS-5y1dNcl-18">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vnZ6OE1XLkMS-5y1dNcl-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;fontFamily=Times New Roman;" value="Проектирвание БД" vertex="1">
+          <mxGeometry height="60" width="200" x="260" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="vnZ6OE1XLkMS-5y1dNcl-13" edge="1" parent="1" source="vnZ6OE1XLkMS-5y1dNcl-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=14;fontFamily=Times New Roman;" target="vnZ6OE1XLkMS-5y1dNcl-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vnZ6OE1XLkMS-5y1dNcl-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;fontFamily=Times New Roman;" value="Разработка алгоритма работы программы" vertex="1">
+          <mxGeometry height="60" width="200" x="260" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="vnZ6OE1XLkMS-5y1dNcl-14" edge="1" parent="1" source="vnZ6OE1XLkMS-5y1dNcl-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=14;fontFamily=Times New Roman;" target="vnZ6OE1XLkMS-5y1dNcl-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vnZ6OE1XLkMS-5y1dNcl-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;fontFamily=Times New Roman;" value="Программирование" vertex="1">
+          <mxGeometry height="60" width="200" x="260" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="vnZ6OE1XLkMS-5y1dNcl-15" edge="1" parent="1" source="vnZ6OE1XLkMS-5y1dNcl-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=14;fontFamily=Times New Roman;" target="vnZ6OE1XLkMS-5y1dNcl-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vnZ6OE1XLkMS-5y1dNcl-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;fontFamily=Times New Roman;" value="Тестирование программы" vertex="1">
+          <mxGeometry height="60" width="200" x="260" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="vnZ6OE1XLkMS-5y1dNcl-16" edge="1" parent="1" source="vnZ6OE1XLkMS-5y1dNcl-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=14;fontFamily=Times New Roman;" target="vnZ6OE1XLkMS-5y1dNcl-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vnZ6OE1XLkMS-5y1dNcl-25" connectable="0" parent="vnZ6OE1XLkMS-5y1dNcl-16" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=14;fontFamily=Times New Roman;" value="НЕТ" vertex="1">
+          <mxGeometry relative="1" x="-0.45" y="-1" as="geometry">
+            <mxPoint x="11" y="9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vnZ6OE1XLkMS-5y1dNcl-22" edge="1" parent="1" source="vnZ6OE1XLkMS-5y1dNcl-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=14;fontFamily=Times New Roman;" target="vnZ6OE1XLkMS-5y1dNcl-5">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="200" y="860" />
+              <mxPoint x="200" y="650" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vnZ6OE1XLkMS-5y1dNcl-24" connectable="0" parent="vnZ6OE1XLkMS-5y1dNcl-22" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=14;fontFamily=Times New Roman;" value="ДА" vertex="1">
+          <mxGeometry relative="1" x="-0.8424" y="2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vnZ6OE1XLkMS-5y1dNcl-7" parent="1" style="rhombus;whiteSpace=wrap;html=1;fontSize=14;fontFamily=Times New Roman;" value="Ошибки присутствуют" vertex="1">
+          <mxGeometry height="80" width="200" x="260" y="820" as="geometry" />
+        </mxCell>
+        <mxCell id="vnZ6OE1XLkMS-5y1dNcl-17" edge="1" parent="1" source="vnZ6OE1XLkMS-5y1dNcl-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=14;fontFamily=Times New Roman;" target="vnZ6OE1XLkMS-5y1dNcl-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vnZ6OE1XLkMS-5y1dNcl-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;fontFamily=Times New Roman;" value="Подготовка финальной версии приложения" vertex="1">
+          <mxGeometry height="60" width="200" x="260" y="940" as="geometry" />
+        </mxCell>
+        <mxCell id="vnZ6OE1XLkMS-5y1dNcl-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=34;fontSize=14;fontFamily=Times New Roman;" value="Конец" vertex="1">
+          <mxGeometry height="50" width="205" x="257.5" y="1040" as="geometry" />
+        </mxCell>
+        <mxCell id="vnZ6OE1XLkMS-5y1dNcl-20" edge="1" parent="1" source="vnZ6OE1XLkMS-5y1dNcl-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=14;fontFamily=Times New Roman;" target="vnZ6OE1XLkMS-5y1dNcl-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vnZ6OE1XLkMS-5y1dNcl-26" connectable="0" parent="vnZ6OE1XLkMS-5y1dNcl-20" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=14;fontFamily=Times New Roman;" value="ДА" vertex="1">
+          <mxGeometry relative="1" x="-0.55" as="geometry">
+            <mxPoint y="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vnZ6OE1XLkMS-5y1dNcl-21" edge="1" parent="1" source="vnZ6OE1XLkMS-5y1dNcl-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=14;fontFamily=Times New Roman;" target="vnZ6OE1XLkMS-5y1dNcl-3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="200" y="440" />
+              <mxPoint x="200" y="330" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vnZ6OE1XLkMS-5y1dNcl-27" connectable="0" parent="vnZ6OE1XLkMS-5y1dNcl-21" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=14;fontFamily=Times New Roman;" value="НЕТ" vertex="1">
+          <mxGeometry relative="1" x="-0.7217" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vnZ6OE1XLkMS-5y1dNcl-18" parent="1" style="rhombus;whiteSpace=wrap;html=1;fontSize=14;fontFamily=Times New Roman;" value="БД функционирует корректно" vertex="1">
+          <mxGeometry height="80" width="200" x="260" y="400" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

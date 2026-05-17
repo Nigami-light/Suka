@@ -1,0 +1,11 @@
+idProdOrders;ProdOrdersProdId;ProdOrdersOrderId;ProdOrdersCount
+1;1;1;2
+2;2;1;2
+3;3;2;1
+4;4;2;1
+5;5;3;10
+6;6;3;10
+7;7;;
+8;8;;
+9;9;;
+10;10;;

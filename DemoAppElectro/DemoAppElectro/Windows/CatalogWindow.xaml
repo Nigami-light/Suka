@@ -1,0 +1,226 @@
+﻿<Window x:Class="DemoAppElectro.Windows.CatalogWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:DemoAppElectro.Windows"
+        xmlns:conv="clr-namespace:DemoAppElectro.Converters"
+        Title="Каталог товаров"
+        Width="860"
+        Height="770"
+        Icon="../Images/Icon.ico"
+        ResizeMode="NoResize"
+        WindowStartupLocation="CenterScreen"
+        mc:Ignorable="d">
+
+    <Window.Resources>
+        <conv:CrossedPriceConverter x:Key="CrossedPriceConverter" />
+        <conv:ImagePathConverter x:Key="ImagePathConverter" />
+        <conv:SaleToBackgroundConverter x:Key="SaleToBackgroundConverter" />
+        <!--<conv:FinalPriceConverter x:Key="FinalPriceConverter" />-->
+    </Window.Resources>
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="auto" />
+            <RowDefinition Height="auto" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="auto" />
+        </Grid.RowDefinitions>
+        <Grid x:Name="header" Grid.Row="0" />
+
+        <Border
+            Grid.Row="0"
+            Padding="10"
+            Background="#7FFF00">
+
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition />
+                    <RowDefinition />
+                </Grid.RowDefinitions>
+                <TextBlock
+                    x:Name="UserNameTB"
+                    Margin="5"
+                    HorizontalAlignment="Right"
+                    VerticalAlignment="Top"
+                    FontWeight="Bold" />
+
+                <Button
+                    x:Name="exitBtn"
+                    Grid.Row="1"
+                    Width="100"
+                    Margin="5"
+                    HorizontalAlignment="Right"
+                    VerticalAlignment="Bottom"
+                    Click="exitBtn_Click"
+                    Content="Выход"
+                    Cursor="Hand" />
+            </Grid>
+        </Border>
+
+        <Grid
+            x:Name="SortGrid"
+            Grid.Row="1"
+            Visibility="Collapsed">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="2*" />
+                <ColumnDefinition Width="2*" />
+                <ColumnDefinition Width="*" />
+            </Grid.ColumnDefinitions>
+
+            <Grid>
+                <StackPanel>
+                    <TextBlock FontSize="15" Text="Поиск" />
+                    <!--<TextBox
+                        x:Name="SearchTB"
+                        Height="30"
+                        BorderThickness="2"
+                        TextChanged="SearchTB_TextChanged" />-->
+                </StackPanel>
+
+
+
+            </Grid>
+
+            <!--<ComboBox
+                x:Name="SupplierCB"
+                Grid.Column="1"
+                Height="30"
+                Margin="5,15,5,5"
+                VerticalAlignment="Center"
+                DisplayMemberPath="SuppliersNamel"
+                SelectedValuePath="IdSuppliers"
+                SelectionChanged="SupplierCB_SelectionChanged" />-->
+
+            <!--<ComboBox
+                x:Name="SortCB"
+                Grid.Column="2"
+                Margin="5,15,5,5"
+                SelectionChanged="SortCB_SelectionChanged">
+                <ComboBoxItem Content="Без сортировки" IsSelected="True" />
+                <ComboBoxItem Content="По возрастанию" />
+                <ComboBoxItem Content="По убыванию" />
+            </ComboBox>-->
+        </Grid>
+        <Border
+            Grid.Row="2"
+            Margin="5"
+            Style="{StaticResource ListBorder}">
+
+            <ListBox
+                x:Name="prodList"
+                BorderThickness="0"
+                ScrollViewer.VerticalScrollBarVisibility="Hidden">
+
+
+                <ListBox.ItemTemplate>
+                    <DataTemplate>
+                        <Grid>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="200" />
+                                <ColumnDefinition Width="500" />
+                                <ColumnDefinition Width="100" />
+                            </Grid.ColumnDefinitions>
+
+                            <Border
+                                Grid.Column="0"
+                                Margin="5"
+                                Style="{StaticResource ListBorder}">
+                                <Image x:Name="prodImg" Source="{Binding ProductsImage, Converter={StaticResource ImagePathConverter}}" />
+                            </Border>
+
+                            <Border
+                                Grid.Column="1"
+                                Margin="5"
+                                BorderThickness="1"
+                                Style="{StaticResource ListBorder}">
+
+                                <StackPanel VerticalAlignment="Center">
+                                    <TextBlock FontWeight="Bold">
+                                        <Run Text="{Binding ProductsCat.CategoriesName}" />
+                                        <Run Text="{Binding ProductsNameNavigation.ProdnamesName}" />
+                                    </TextBlock>
+                                    <TextBlock FontWeight="Bold" Text="Описание: " />
+                                    <TextBlock
+                                        Margin="0,0,0,5"
+                                        Text="{Binding ProductsDescription}"
+                                        TextWrapping="Wrap" />
+                                    <TextBlock Text="{Binding ProductsManuf.ManufacturersName, StringFormat='Производитель: {0}'}" />
+                                    <TextBlock Text="{Binding ProductsSupp.SuppliersNamel, StringFormat='Поставщик: {0}'}" />
+                                    <StackPanel Margin="0,5,0,0" Orientation="Horizontal">
+                                        <!--<TextBlock
+                                            FontWeight="Bold"
+                                            Foreground="Black"
+                                            Text="{Binding Converter={StaticResource FinalPriceConverter}}" />-->
+                                        <TextBlock
+                                            Foreground="Red"
+                                            Text="{Binding ProductsPrice, StringFormat='{}{0:N0} ₽'}"
+                                            TextDecorations="{Binding ProductsSale, Converter={StaticResource CrossedPriceConverter}}" />
+
+                                    </StackPanel>
+                                    <TextBlock Text="Единица измерения: шт." />
+                                    <TextBlock Text="{Binding ProductsCount, StringFormat='Количество на складе: {0}'}" />
+                                </StackPanel>
+
+                            </Border>
+
+                            <Border
+                                Grid.Column="2"
+                                Background="{Binding ProductsSale, Converter={StaticResource SaleToBackgroundConverter}}"
+                                Style="{StaticResource ListBorder}">
+                                <TextBlock
+                                    HorizontalAlignment="Center"
+                                    VerticalAlignment="Center"
+                                    FontWeight="Bold"
+                                    Text="{Binding ProductsSale, StringFormat='-{0}%'}" />
+                            </Border>
+
+                        </Grid>
+                    </DataTemplate>
+                </ListBox.ItemTemplate>
+            </ListBox>
+        </Border>
+
+        <Grid
+            x:Name="AdminPanel"
+            Grid.Row="3"
+            Visibility="Collapsed">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition />
+                <ColumnDefinition />
+                <ColumnDefinition />
+            </Grid.ColumnDefinitions>
+
+            <!--<Button
+                x:Name="AddProdBtn"
+                Width="250"
+                Height="40"
+                Click="AddProdBtn_Click"
+                Content="Добавить товар"
+                Cursor="Hand"
+                Style="{StaticResource StyledBtn}" />-->
+
+            <!--<Button
+                x:Name="EditProdBtn"
+                Grid.Column="1"
+                Width="250"
+                Height="40"
+                Click="EditProdBtn_Click"
+                Content="Редактировать товар"
+                Cursor="Hand"
+                Style="{StaticResource StyledBtn}" />-->
+
+            <!--<Button
+                x:Name="DelProdBtn"
+                Grid.Column="2"
+                Width="250"
+                Height="40"
+                Click="DelProdBtn_Click"
+                Content="Удалить товар"
+                Cursor="Hand"
+                Style="{StaticResource StyledBtn}" />-->
+
+        </Grid>
+    </Grid>
+</Window>

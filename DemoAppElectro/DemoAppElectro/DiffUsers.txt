@@ -1,0 +1,5 @@
+Три вида пользователей, полученных из БД с помощью запроса
+use electronics;
+select users.UsersLastName, users.UsersFirstName, users.UsersMiddleName, users.UsersEmail, users.UsersPassword, userroles.UserrolesName from users
+join userroles
+on users.UsersRoleId = userroles.iduserroles;
